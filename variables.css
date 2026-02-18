@@ -1,0 +1,263 @@
+/*
+ * Design Token Variables
+ * 
+ * This file contains CSS custom properties (variables) based on Fluent Design System tokens.
+ * You can add your own custom tokens or override these values for your project needs.
+ * 
+ * For full Fluent token support, install: npm install @fluentui/tokens
+ * Documentation: https://fluent2.microsoft.design/design-tokens
+ */
+
+:root {
+  /* ==========================================================================
+     COLOR TOKENS
+     ========================================================================== */
+  
+  /* Brand Colors */
+  --colorBrandBackground: #0078d4;
+  --colorBrandBackgroundHover: #106ebe;
+  --colorBrandBackgroundPressed: #005a9e;
+  --colorBrandForeground1: #0078d4;
+  --colorBrandForeground2: #106ebe;
+  --colorBrandForegroundLink: #0067b8;
+  
+  /* Neutral Colors - Backgrounds */
+  --colorNeutralBackground1: #ffffff;
+  --colorNeutralBackground1Hover: #f5f5f5;
+  --colorNeutralBackground1Pressed: #e0e0e0;
+  --colorNeutralBackground2: #fafafa;
+  --colorNeutralBackground3: #f5f5f5;
+  --colorNeutralBackground4: #f0f0f0;
+  --colorNeutralBackground5: #e0e0e0;
+  --colorNeutralBackground6: #d1d1d1;
+  
+  /* Neutral Colors - Foregrounds */
+  --colorNeutralForeground1: #242424;
+  --colorNeutralForeground2: #424242;
+  --colorNeutralForeground3: #616161;
+  --colorNeutralForeground4: #707070;
+  --colorNeutralForegroundDisabled: #c7c7c7;
+  --colorNeutralForegroundOnBrand: #ffffff;
+  
+  /* Subtle Colors */
+  --colorSubtleBackground: transparent;
+  --colorSubtleBackgroundHover: #f5f5f5;
+  --colorSubtleBackgroundPressed: #e0e0e0;
+  --colorSubtleForeground: #424242;
+  
+  /* Status Colors - Success */
+  --colorStatusSuccessBackground: #dff6dd;
+  --colorStatusSuccessForeground: #107c10;
+  --colorStatusSuccessBorder: #0e700e;
+  
+  /* Status Colors - Warning */
+  --colorStatusWarningBackground: #fff4ce;
+  --colorStatusWarningForeground: #8a5e00;
+  --colorStatusWarningBorder: #997700;
+  
+  /* Status Colors - Danger/Error */
+  --colorStatusDangerBackground: #fde7e9;
+  --colorStatusDangerForeground: #c50f1f;
+  --colorStatusDangerBorder: #a80000;
+  
+  /* Status Colors - Info */
+  --colorStatusInfoBackground: #e1f5fe;
+  --colorStatusInfoForeground: #0078d4;
+  --colorStatusInfoBorder: #0067b8;
+  
+  /* Border Colors */
+  --colorNeutralStroke1: #d1d1d1;
+  --colorNeutralStroke2: #e0e0e0;
+  --colorNeutralStrokeDisabled: #e0e0e0;
+  --colorBrandStroke1: #0078d4;
+  --colorBrandStroke2: #0067b8;
+  
+  /* ==========================================================================
+     SPACING TOKENS
+     ========================================================================== */
+  
+  --spacingHorizontalNone: 0;
+  --spacingHorizontalXXS: 2px;
+  --spacingHorizontalXS: 4px;
+  --spacingHorizontalSNudge: 6px;
+  --spacingHorizontalS: 8px;
+  --spacingHorizontalMNudge: 10px;
+  --spacingHorizontalM: 12px;
+  --spacingHorizontalL: 16px;
+  --spacingHorizontalXL: 20px;
+  --spacingHorizontalXXL: 24px;
+  --spacingHorizontalXXXL: 32px;
+  
+  --spacingVerticalNone: 0;
+  --spacingVerticalXXS: 2px;
+  --spacingVerticalXS: 4px;
+  --spacingVerticalSNudge: 6px;
+  --spacingVerticalS: 8px;
+  --spacingVerticalMNudge: 10px;
+  --spacingVerticalM: 12px;
+  --spacingVerticalL: 16px;
+  --spacingVerticalXL: 20px;
+  --spacingVerticalXXL: 24px;
+  --spacingVerticalXXXL: 32px;
+  
+  /* ==========================================================================
+     TYPOGRAPHY TOKENS
+     ========================================================================== */
+  
+  /* Font Families */
+  --fontFamilyBase: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Helvetica Neue', sans-serif;
+  --fontFamilyMonospace: 'Consolas', 'Monaco', 'Courier New', monospace;
+  --fontFamilyNumeric: 'Bahnschrift', 'Segoe UI', sans-serif;
+  
+  /* Font Sizes */
+  --fontSizeBase100: 10px;
+  --fontSizeBase200: 12px;
+  --fontSizeBase300: 14px;
+  --fontSizeBase400: 16px;
+  --fontSizeBase500: 20px;
+  --fontSizeBase600: 24px;
+  --fontSizeBase700: 28px;
+  --fontSizeBase800: 32px;
+  --fontSizeBase900: 40px;
+  --fontSizeBase1000: 48px;
+  
+  /* Font Weights */
+  --fontWeightRegular: 400;
+  --fontWeightMedium: 500;
+  --fontWeightSemibold: 600;
+  --fontWeightBold: 700;
+  
+  /* Line Heights */
+  --lineHeightBase100: 14px;
+  --lineHeightBase200: 16px;
+  --lineHeightBase300: 20px;
+  --lineHeightBase400: 22px;
+  --lineHeightBase500: 28px;
+  --lineHeightBase600: 32px;
+  --lineHeightBase700: 36px;
+  --lineHeightBase800: 40px;
+  --lineHeightBase900: 52px;
+  --lineHeightBase1000: 64px;
+  
+  /* ==========================================================================
+     BORDER RADIUS TOKENS
+     ========================================================================== */
+  
+  --borderRadiusNone: 0;
+  --borderRadiusSmall: 2px;
+  --borderRadiusMedium: 4px;
+  --borderRadiusLarge: 6px;
+  --borderRadiusXLarge: 8px;
+  --borderRadiusCircular: 9999px;
+  
+  /* ==========================================================================
+     SHADOW TOKENS
+     ========================================================================== */
+  
+  --shadow2: 0 0 2px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.14);
+  --shadow4: 0 0 2px rgba(0, 0, 0, 0.12), 0 2px 4px rgba(0, 0, 0, 0.14);
+  --shadow8: 0 0 2px rgba(0, 0, 0, 0.12), 0 4px 8px rgba(0, 0, 0, 0.14);
+  --shadow16: 0 0 2px rgba(0, 0, 0, 0.12), 0 8px 16px rgba(0, 0, 0, 0.14);
+  --shadow28: 0 0 8px rgba(0, 0, 0, 0.12), 0 14px 28px rgba(0, 0, 0, 0.14);
+  --shadow64: 0 0 8px rgba(0, 0, 0, 0.12), 0 32px 64px rgba(0, 0, 0, 0.14);
+  
+  /* ==========================================================================
+     DURATION TOKENS (for animations/transitions)
+     ========================================================================== */
+  
+  --durationUltraFast: 50ms;
+  --durationFaster: 100ms;
+  --durationFast: 150ms;
+  --durationNormal: 200ms;
+  --durationGentle: 250ms;
+  --durationSlow: 300ms;
+  --durationSlower: 400ms;
+  --durationUltraSlow: 500ms;
+  
+  /* ==========================================================================
+     CURVE TOKENS (easing functions)
+     ========================================================================== */
+  
+  --curveLinear: linear;
+  --curveEasyEase: cubic-bezier(0.33, 0.00, 0.67, 1.00);
+  --curveEasyEaseMax: cubic-bezier(0.80, 0.00, 0.20, 1.00);
+  --curveAccelerateMax: cubic-bezier(1.00, 0.00, 1.00, 1.00);
+  --curveAccelerateMid: cubic-bezier(0.70, 0.00, 1.00, 0.50);
+  --curveDecelerateMax: cubic-bezier(0.00, 0.00, 0.00, 1.00);
+  --curveDecelerateMid: cubic-bezier(0.10, 0.90, 0.20, 1.00);
+  
+  /* ==========================================================================
+     Z-INDEX TOKENS
+     ========================================================================== */
+  
+  --zIndexBase: 0;
+  --zIndexContent: 1;
+  --zIndexOverlay: 1000;
+  --zIndexPopup: 2000;
+  --zIndexModal: 3000;
+  --zIndexTooltip: 4000;
+  --zIndexNotification: 5000;
+  
+  /* ==========================================================================
+     CUSTOM TOKENS
+     Add your project-specific tokens below this section
+     ========================================================================== */
+  
+  /* Example custom tokens - uncomment and modify as needed */
+  
+  /* --customPrimaryColor: #your-color; */
+  /* --customSecondaryColor: #your-color; */
+  /* --customAccentColor: #your-color; */
+  
+  /* --customSpacingUnit: 8px; */
+  /* --customMaxWidth: 1200px; */
+  /* --customSidebarWidth: 280px; */
+  
+  /* --customHeaderHeight: 64px; */
+  /* --customFooterHeight: 80px; */
+  
+  /* ==========================================================================
+     DARK MODE OVERRIDES
+     Uncomment and customize for dark theme support
+     ========================================================================== */
+  
+  /*
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --colorNeutralBackground1: #1f1f1f;
+      --colorNeutralBackground2: #292929;
+      --colorNeutralBackground3: #323232;
+      --colorNeutralForeground1: #ffffff;
+      --colorNeutralForeground2: #e0e0e0;
+      --colorNeutralForeground3: #c7c7c7;
+    }
+  }
+  */
+}
+
+/* ==========================================================================
+   ALTERNATE DARK THEME CLASS
+   Apply .dark-theme to body or root element for manual dark mode
+   ========================================================================== */
+
+/*
+.dark-theme {
+  --colorNeutralBackground1: #1f1f1f;
+  --colorNeutralBackground2: #292929;
+  --colorNeutralBackground3: #323232;
+  --colorNeutralBackground4: #3d3d3d;
+  --colorNeutralBackground5: #474747;
+  --colorNeutralBackground6: #525252;
+  
+  --colorNeutralForeground1: #ffffff;
+  --colorNeutralForeground2: #e0e0e0;
+  --colorNeutralForeground3: #c7c7c7;
+  --colorNeutralForeground4: #adadad;
+  
+  --colorSubtleBackgroundHover: #292929;
+  --colorSubtleBackgroundPressed: #323232;
+  
+  --colorNeutralStroke1: #525252;
+  --colorNeutralStroke2: #474747;
+}
+*/
