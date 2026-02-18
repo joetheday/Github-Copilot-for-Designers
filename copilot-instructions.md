@@ -54,17 +54,18 @@ Fluent tokens are organized into several categories:
 #### **Typography Tokens**
 - Type ramp for consistent typography hierarchy
   - `fontFamilyBase` - Default font family (Segoe UI)
-  - `fontSizeBase200` - Caption (10px)
-  - `fontSizeBase300` - Body (12px)
-  - `fontSizeBase400` - Body (14px)
-  - `fontSizeBase500` - Subtitle (16px)
-  - `fontSizeBase600` - Title (18px)
+  - `fontSizeBase100` - Caption (10px)
+  - `fontSizeBase200` - Body (12px)
+  - `fontSizeBase300` - Body (14px)
+  - `fontSizeBase400` - Body (16px)
+  - `fontSizeBase500` - Subtitle (20px)
+  - `fontSizeBase600` - Title (24px)
   - `fontWeightRegular` (400)
   - `fontWeightSemibold` (600)
   - `fontWeightBold` (700)
-  - `lineHeightBase100` - Tight (16px)
-  - `lineHeightBase200` - Snug (20px)
-  - `lineHeightBase300` - Normal (24px)
+  - `lineHeightBase100` - Tight (14px)
+  - `lineHeightBase200` - Snug (16px)
+  - `lineHeightBase300` - Normal (20px)
 
 #### **Border Radius Tokens**
 - Consistent corner radii

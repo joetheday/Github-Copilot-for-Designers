@@ -1,4 +1,4 @@
-# Github Copilot for Designers
+# GitHub Copilot for Designers
 
 A starting point for Microsoft designers using GitHub Copilot or Claude Code with Fluent Design System tokens.
 
@@ -40,7 +40,7 @@ Both files include:
 
 1. **Clone this repository**
    ```bash
-   git clone https://github.com/joetheday/Github-Copilot-for-Designers.git
+   git clone https://github.com/joetheday/GitHub-Copilot-for-Designers.git
    ```
 
 2. **Import CSS files in your HTML**
