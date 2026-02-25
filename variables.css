@@ -215,6 +215,15 @@
   
   /* --customHeaderHeight: 64px; */
   /* --customFooterHeight: 80px; */
+
+  /* Hero / Display Typography (for large presentation layouts) */
+  --fontSizeHero700: 68px;
+  --fontSizeHero900: 128px;
+  --lineHeightHero700: 92px;
+  --lineHeightHero900: 108px;
+
+  /* Neutral Grey (Fluent grey/70) */
+  --colorNeutralGrey70: #b3b3b3;
   
   /* ==========================================================================
      DARK MODE OVERRIDES
